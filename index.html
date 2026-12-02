@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VoxRole Demo</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 64px 20px;
+      background: #f3f6fc;
+      color: #1e293b;
+      font-family: system-ui, sans-serif;
+      line-height: 1.7;
+    }
+    main { max-width: 800px; margin: auto; }
+    section {
+      background: white;
+      padding: 32px;
+      margin-bottom: 24px;
+      border-radius: 18px;
+      box-shadow: 0 8px 30px rgba(30, 41, 59, .06);
+    }
+    h1 { margin-top: 0; font-size: 40px; color: #2563eb; }
+    button {
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 10px;
+      background: #2563eb;
+      color: white;
+      font: inherit;
+      cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+    button:focus-visible { outline: 3px solid #1e293b; outline-offset: 4px; }
+    footer { text-align: center; color: #64748b; }
+  </style>
+</head>
+<body>
+  <main>
+    <section>
+      <h1>VoxRole Demo</h1>
+      <p>欢迎访问我的项目展示页面。</p>
+      <p>这里可以放置项目介绍、音频样例和实验结果。</p>
+    </section>
+    <section>
+      <h2>交互测试</h2>
+      <p>点击按钮，测试页面是否正常运行。</p>
+      <button id="demo-button" type="button">点击测试</button>
+      <p id="message" role="status"></p>
+    </section>
+    <footer>VoxRole · GitHub Pages Demo</footer>
+  </main>
+  <script>
+    document.getElementById("demo-button").addEventListener("click", () => {
+      document.getElementById("message").textContent =
+        "测试成功！页面中的 JavaScript 正常运行。";
+    });
+  </script>
+</body>
+</html>
